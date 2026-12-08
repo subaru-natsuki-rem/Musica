@@ -1,0 +1,6 @@
+{
+  "name": "Pentagrama",
+  "description": "Transcriptor de audio de instrumentos musicales a partitura con reproducción sintetizada y exportación a PDF/PNG.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

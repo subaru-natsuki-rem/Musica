@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Pentagrama</string>
+    <string name="nav_studio">Estudio</string>
+    <string name="nav_library">Partituras</string>
+    <string name="studio_subtitle">Elige un instrumento y convierte cualquier audio en partitura</string>
+    <string name="search_instruments_hint">Buscar instrumento (piano, violín, saxofón…)</string>
+    <string name="search_library_hint">Buscar por título o instrumento…</string>
+    <string name="tab_file">Archivo</string>
+    <string name="tab_link">Enlace</string>
+    <string name="tab_record">Grabar</string>
+    <string name="transcribe_cta">Transcribir a partitura</string>
+    <string name="empty_library_title">Aún no tienes partituras</string>
+    <string name="empty_library_body">Selecciona un instrumento en el Estudio y sube un audio, pega un enlace o graba una melodía para guardar tu primera partitura aquí.</string>
+    <string name="go_to_studio">Ir al Estudio</string>
+</resources>
